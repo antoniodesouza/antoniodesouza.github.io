@@ -605,8 +605,11 @@ body {
 }
 
 .timeline-menu-btn {
-    width: 40px;
+    min-width: 40px;
     height: 40px;
+    padding: 0 10px;
+    gap: 6px;
+    justify-content: flex-start;
     border: none;
     border-radius: 6px;
     background: #e9ecef;
@@ -621,6 +624,13 @@ body {
 
 .timeline-menu-btn svg {
     display: block;
+}
+
+.timeline-menu-label {
+    font-size: 9px;
+    line-height: 1;
+    letter-spacing: .02em;
+    white-space: nowrap;
 }
 
 .timeline-menu-btn:hover {
@@ -641,16 +651,7 @@ body.hide-description .card-description {
 
 @media screen and (max-width:768px) {
     .timeline-menu {
-        top: 10px;
-        right: 10px;
-        gap: 5px;
-        padding: 5px;
-    }
-
-    .timeline-menu-btn {
-        width: 34px;
-        height: 34px;
-        font-size: 15px;
+        display: none;
     }
 }
 

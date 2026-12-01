@@ -18,19 +18,20 @@
     <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
     <script src="assets/vendor/jquery-1.10.2.min.js"></script>
     <script src="assets/vendor/bootstrap.min.js"></script>
-    <link href="assets/css/timeline.css?v=2" rel="stylesheet">
-    <script src="assets/js/timeline.js?v=6"></script>
+    <link href="assets/css/timeline.css?v=3" rel="stylesheet">
+    <script src="assets/js/timeline.js?v=7"></script>
 </head>
 
 <body onload="start();">
     <div class="timeline-menu">
-        <button type="button" class="timeline-menu-btn active" data-target="experience" title="Experiência Profissional"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 2a1 1 0 0 0-1 1v1H5a2 2 0 0 0-2 2v3h18V6a2 2 0 0 0-2-2h-3V3a1 1 0 0 0-1-1H9zm1 2h4v1h-4V4zM3 10v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8H3zm8 2h2v2h-2v-2z"/></svg></button>
-        <button type="button" class="timeline-menu-btn active" data-target="degree" title="Formação"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4.09L12 21l7-3.73v-4.09l-7 3.82-7-3.82z"/></svg></button>
-        <button type="button" class="timeline-menu-btn active" data-target="tags" title="Tags"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.63 5.84A1.99 1.99 0 0 0 16.05 5H5c-1.1 0-2 .9-2 2v3.5c0 .53.21 1.04.59 1.41l7.5 7.5c.78.78 2.05.78 2.83 0l7.5-7.5c.38-.37.59-.88.59-1.41V7c0-.55-.22-1.05-.58-1.41l-3.8.25zM8 10.5A1.5 1.5 0 1 1 8 7.5a1.5 1.5 0 0 1 0 3z"/></svg></button>
-        <button type="button" class="timeline-menu-btn active" data-target="description" title="Descrições"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4 5h16v2H4V5zm0 6h16v2H4v-2zm0 6h10v2H4v-2z"/></svg></button>
+        <button type="button" class="timeline-menu-btn active" data-target="experience" title="Experiência Profissional"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 2a1 1 0 0 0-1 1v1H5a2 2 0 0 0-2 2v3h18V6a2 2 0 0 0-2-2h-3V3a1 1 0 0 0-1-1H9zm1 2h4v1h-4V4zM3 10v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8H3zm8 2h2v2h-2v-2z"/></svg><span class="timeline-menu-label">Experiência</span></button>
+        <button type="button" class="timeline-menu-btn active" data-target="degree" title="Formação"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4.09L12 21l7-3.73v-4.09l-7 3.82-7-3.82z"/></svg><span class="timeline-menu-label">Formação</span></button>
+        <button type="button" class="timeline-menu-btn active" data-target="tags" title="Tags"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.63 5.84A1.99 1.99 0 0 0 16.05 5H5c-1.1 0-2 .9-2 2v3.5c0 .53.21 1.04.59 1.41l7.5 7.5c.78.78 2.05.78 2.83 0l7.5-7.5c.38-.37.59-.88.59-1.41V7c0-.55-.22-1.05-.58-1.41l-3.8.25zM8 10.5A1.5 1.5 0 1 1 8 7.5a1.5 1.5 0 0 1 0 3z"/></svg><span class="timeline-menu-label">Tags</span></button>
+        <button type="button" class="timeline-menu-btn active" data-target="description" title="Descrições"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4 5h16v2H4V5zm0 6h16v2H4v-2zm0 6h10v2H4v-2z"/></svg><span class="timeline-menu-label">Descrições</span></button>
         <button type="button" class="timeline-menu-btn theme-toggle-btn" id="themeToggleBtn" title="Alternar tema claro/escuro">
             <span class="icon-sun"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 4.5a1 1 0 0 1-1-1V2a1 1 0 0 1 2 0v1.5a1 1 0 0 1-1 1zm0 17a1 1 0 0 1-1-1V19a1 1 0 0 1 2 0v1.5a1 1 0 0 1-1 1zM4.22 5.64a1 1 0 0 1-1.41-1.41l.71-.71a1 1 0 1 1 1.41 1.41l-.71.71zm14.85 14.85a1 1 0 0 1-1.41-1.41l.71-.71a1 1 0 0 1 1.41 1.41l-.71.71zM2 12a1 1 0 0 1 1-1h1.5a1 1 0 0 1 0 2H3a1 1 0 0 1-1-1zm17 0a1 1 0 0 1 1-1h1.5a1 1 0 0 1 0 2H20a1 1 0 0 1-1-1zM4.22 18.36l-.71.71a1 1 0 1 1-1.41-1.41l.71-.71a1 1 0 0 1 1.41 1.41zM19.07 5.64l-.71-.71a1 1 0 0 1 1.41-1.41l.71.71a1 1 0 0 1-1.41 1.41zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></span>
             <span class="icon-moon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.05 8.05 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 13.69 12.15 1 1 0 0 0-.05-1.51z"/></svg></span>
+            <span class="timeline-menu-label">Tema</span>
         </button>
     </div>
     <div class="container">

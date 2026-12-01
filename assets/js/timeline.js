@@ -9,8 +9,8 @@ $(function () {
     updateYearLabelsVisibility();
   });
 
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  $("body").toggleClass("theme-dark", prefersDark);
+  // sempre inicia no tema claro (não herda do SO)
+  $("body").removeClass("theme-dark");
 
   $("#themeToggleBtn").on("click", function () {
     $("body").toggleClass("theme-dark");
