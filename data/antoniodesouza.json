@@ -31,7 +31,7 @@
       "employer": "Desrotulando",
       "title": "Staff Software Engineer",
       "description": [
-        "Liderança técnica e arquitetura do ecossistema de produto: app, APIs, painel administrativo, plugin WordPress e dados, da captura no app à operação em produção.",
+        "Liderança técnica e arquitetura do ecossistema de produto: app, APIs, painel administrativo e dados, da captura no app à operação em produção.",
         "Apps nativos iOS (Swift), Android (Kotlin) e Flutter (Dart) e APIs em Go, Node.js e Python, com infraestrutura serverless em AWS, GCP e Firebase.",
         "Liberação automatizada de produtos com Anthropic Message Batches e modo sombra: 93% publicados direto e 3% para revisão humana, a cerca de US$ 0,0115 por produto.",
         "Governança de IA no back-office: prompts versionados, testes com imagens reais, telemetria de tokens, auditoria e revisão humana.",
