@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Antonio de Souza</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 16px;
+            min-height: 100vh;
+            background: #eee;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 15px;
+            line-height: 1.45;
+            color: #1f2530;
+        }
+
+        .page {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 48px 68px 56px;
+            box-shadow: 0 2px 14px rgba(0, 0, 0, .06);
+        }
+
+        header { text-align: center; padding-bottom: 14px; }
+        header h1 { margin: 0; font-size: 30px; font-weight: bold; color: #111827; }
+        header .headline { margin-top: 2px; font-style: italic; color: #4b5563; font-size: 17px; }
+        header .contacts { margin-top: 12px; font-size: 14px; color: #4b5563; }
+        header .contacts a { color: #4b5563; text-decoration: underline; }
+        header .contacts .sep { margin: 0 6px; }
+
+        section { border-top: 1px solid #111827; padding: 14px 0 6px; }
+        section h2 {
+            margin: 0 0 10px;
+            font-size: 13px;
+            font-weight: normal;
+            letter-spacing: .02em;
+            text-transform: uppercase;
+            color: #111827;
+        }
+
+        .summary { margin: 0; }
+
+        .row {
+            display: grid;
+            grid-template-columns: 145px 1fr;
+            column-gap: 10px;
+            margin-bottom: 14px;
+        }
+        .row:last-child { margin-bottom: 8px; }
+        .row .org { font-weight: bold; color: #111827; font-size: 14px; }
+        .row .date { color: #4b5563; font-size: 14px; white-space: nowrap; }
+        .row .role { font-weight: bold; color: #111827; }
+        .row .desc { margin-top: 1px; }
+
+        @media (max-width: 640px) {
+            .page { padding: 28px 20px; }
+            .row { grid-template-columns: 1fr; }
+            .row .meta { margin-bottom: 2px; }
+            .row .date { white-space: normal; }
+        }
+
+        @page { size: A4; margin: 14mm 10mm; }
+
+        @media print {
+            body { background: #fff; padding: 0; font-size: 10.5pt; line-height: 1.35; }
+            header h1 { font-size: 22pt; }
+            header .headline { font-size: 12pt; }
+            header .contacts { font-size: 10pt; margin-top: 8px; }
+            section { padding: 10px 0 2px; }
+            section h2 { font-size: 9pt; margin-bottom: 8px; }
+            .row { grid-template-columns: 120px 1fr; column-gap: 12px; margin-bottom: 10px; }
+            .row .org, .row .date { font-size: 9.5pt; }
+            .page { box-shadow: none; padding: 0; max-width: none; }
+            .row { break-inside: avoid; }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page" id="cv"></main>
+
+    <script>
+        var MONTHS = { jan: "jan.", fev: "fev.", mar: "mar.", abr: "abr.", mai: "mai.", jun: "jun.", jul: "jul.", ago: "ago.", set: "set.", out: "out.", nov: "nov.", dez: "dez." };
+
+        function esc(s) {
+            return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+                return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+            });
+        }
+
+        function fmtDate(d) {
+            var m = /^(\w{3})\/(\d{4})$/.exec(d || "");
+            return m ? (MONTHS[m[1].toLowerCase()] || m[1]) + " " + m[2] : d;
+        }
+
+        function rows(list, orgKey) {
+            return list.filter(function (e) { return !String(e.title).startsWith("--"); }).map(function (e) {
+                return "<div class='row'>"
+                    + "<div class='meta'><div class='org'>" + esc(e[orgKey]) + "</div>"
+                    + "<div class='date'>" + esc(fmtDate(e.start)) + " – " + esc(fmtDate(e.end)) + "</div></div>"
+                    + "<div><div class='role'>" + esc(e.title) + "</div>"
+                    + (e.description ? "<div class='desc'>" + esc(e.description) + "</div>" : "")
+                    + "</div></div>";
+            }).join("");
+        }
+
+        function section(title, body) {
+            return body ? "<section><h2>" + title + "</h2>" + body + "</section>" : "";
+        }
+
+        fetch("../../data/antoniodesouza.json?" + Date.now())
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+                document.title = "Antonio de Souza";
+                document.getElementById("cv").innerHTML =
+                    "<header><h1>" + esc(d.name) + "</h1>"
+                    + "<div class='headline'>" + esc(d.title) + "</div>"
+                    + "<div class='contacts'><a href='mailto:" + esc(d.email) + "'>" + esc(d.email) + "</a>"
+                    + "<span class='sep'>•</span><a href='https://" + esc(d.website) + "'>" + esc(d.website) + "</a></div></header>"
+                    + section("Resumo profissional", "<p class='summary'>" + esc(d.description) + "</p>")
+                    + section("Experiência profissional", rows(d.experience, "employer"))
+                    + section("Formação acadêmica", rows(d.degree, "institution"))
+                    + section("Cursos", (d.courses || []).length ? rows(d.courses, "institution") : "");
+            });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+{
+  "name": "Antonio de Souza",
+  "avatar": "https://avatars.githubusercontent.com/u/1105363?v=4",
+  "title": "Staff Software Engineer",
+  "description": "Staff Software Engineer com mais de 15 anos de experiência em produtos digitais e financeiros de alto volume transacional e compliance regulatório. Atuação em liderança técnica e arquitetura multi-cloud (AWS, GCP, Azure), apps nativos e multiplataforma, APIs, CI/CD e observabilidade. Hoje foco em soluções de IA generativa com Claude, OpenAI e Gemini, agentes (MCP, LangChain, LangGraph) e RAG.",
+  "email": "contato@antoniodesouza.com.br",
+  "website": "www.antoniodesouza.com.br",
+  "linkedin": "br.linkedin.com/in/antoniodesouza",
+  "social": [
+    {
+      "name": "github",
+      "value": "github.com/antoniodesouza"
+    },
+    {
+      "name": "linkedin",
+      "value": "br.linkedin.com/in/antoniodesouza"
+    },
+    {
+      "name": "medium",
+      "value": "medium.com/@antoniodesouza"
+    },
+    {
+      "name": "stackoverflow",
+      "value": "stackoverflow.com/story/antoniodesouza"
+    }
+  ],
+  "experience": [
+    {
+      "start": "Jul/2021",
+      "end": "Atual",
+      "employer": "Desrotulando",
+      "title": "Staff Software Engineer",
+      "description": "Desenvolvimento de apps nativos iOS (Swift), Android (Kotlin) e multiplataforma com Flutter (Dart). Construção de APIs em Go, Node.js (JavaScript e TypeScript) e Python, com arquitetura serverless em AWS, GCP e Firebase. Pipelines de IA generativa com as APIs Anthropic (Claude), OpenAI e Google Gemini para extração multimodal de dados e OCR, agentes com MCP, LangChain e LangGraph e RAG com pgvector (PostgreSQL), com otimização de custo por camada de modelo e pré-processamento de imagem client-side (OpenCV) para reduzir custo e latência. Modelagem e operação de bancos de dados MySQL, PostgreSQL, AWS DynamoDB, AWS RDS, Redis e Firebase Firestore, além de CI/CD de apps e backends com Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines, Codemagic e Bitrise. Integrações com ferramentas de terceiros utilizando Java e .NET Core.",
+      "skills": "Gemini API, IA Generativa, OpenCV, AWS, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, .NET Core, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines"
+    },
+    {
+      "start": "Abr/2019",
+      "end": "Jun/2021",
+      "employer": "Itaú Unibanco",
+      "title": "Tech Lead | Software Architect",
+      "description": "Liderança técnica de produtos estratégicos de alta visibilidade e volume transacional, incluindo design system corporativo. Definição de arquitetura, padrões de código e evolução multi-cloud (AWS, GCP e Azure) sob exigências de compliance regulatório (LGPD e PCI-DSS). Desenvolvimento de apps nativos Android (Kotlin e Jetpack Compose) e iOS (Swift) e de APIs com Java/Spring Boot e C#/.NET Core, além de front-end em Angular, aplicando Clean Architecture e MVVM, com bancos como MySQL. Observabilidade com Splunk, Grafana/Prometheus e AppDynamics, CI/CD de apps, backends e BFFs com Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions e Bitbucket Pipelines, e mentoria técnica de squads multidisciplinares.",
+      "skills": "AWS, GCP, Azure, C#, .NET Core, Java, Spring Boot, Angular, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines"
+    },
+    {
+      "start": "Fev/2017",
+      "end": "Abr/2019",
+      "employer": "Modalmais",
+      "title": "Tech Lead | Mobile Software Engineer",
+      "description": "Liderança técnica de squads de produtos digitais de alta performance em investimentos e banking. Desenvolvimento de apps nativos iOS (Swift) e Android (Kotlin) e de APIs em C#/.NET Core, Java e Node.js, com bancos como MySQL. CI/CD de apps, backends e BFFs com Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions e Bitbucket Pipelines. Definição e acompanhamento de métricas técnicas e de produto (velocity, cycle time, deployment frequency), uso de Scrum e Kanban e estruturação de programas de mentoria e formação de novos talentos.",
+      "skills": "iOS, Swift, Android, Kotlin, C#, Web API, Node.js, Scrum, Kanban, Java, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines"
+    },
+    {
+      "start": "Fev/2016",
+      "end": "Fev/2017",
+      "employer": "Superdigital",
+      "title": "Tech Lead | Mobile Software Engineer",
+      "description": "Liderança técnica de squad mobile em produto de conta digital, da arquitetura à entrega, em ambiente de alta velocidade e missão crítica. Desenvolvimento de apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) integrados a APIs em C#/.NET. Integração com bancos relacionais (SQL Server, MySQL, PostgreSQL) e NoSQL (MongoDB).",
+      "skills": "iOS, Objective-C, Swift, Android, Java, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
+    },
+    {
+      "start": "Ago/2014",
+      "end": "Fev/2016",
+      "employer": "VMX 360º",
+      "title": "Mobile Software Engineer",
+      "description": "Desenvolvimento de apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas. Integração com APIs em C#/.NET e Node.js e persistência em SQL Server, MySQL, Oracle e MongoDB.",
+      "skills": "iOS, Objective-C, Swift, Android, Java, Kotlin, C#, .NET, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
+    },
+    {
+      "start": "Mar/2014",
+      "end": "Ago/2014",
+      "employer": "Agência Vision",
+      "title": "Mobile Software Engineer",
+      "description": "Desenvolvimento de apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços. Integração via Web API em C#/.NET com Entity Framework e bancos SQL Server, MySQL e Oracle.",
+      "skills": "iOS, Objective-C, Android, Java, C#, .NET, WebAPI, SQL, MySQL, Oracle, Entity Framework"
+    },
+    {
+      "start": "Jul/2012",
+      "end": "Fev/2014",
+      "employer": "Wappa Brasil",
+      "title": "Mobile Software Engineer",
+      "description": "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry. Backend em C#/.NET e Java com Hibernate e bancos SQL Server, Oracle e MySQL.",
+      "skills": "iOS, Objective-C, Android, Java, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL"
+    },
+    {
+      "start": "Fev/2008",
+      "end": "Jul/2012",
+      "employer": "devpartner",
+      "title": "Engenheiro de Software",
+      "description": "Desenvolvimento de soluções web e mobile para diversos clientes, atuando com múltiplas tecnologias: C#/.NET (Entity Framework), ASP Clássico, Java e PHP. Modelagem e consultas em SQL Server, MySQL e Oracle.",
+      "skills": "C#, .NET, ASP Classico, Java, PHP, SQL Server, MySQL, SQL, Oracle, Entity Framework"
+    }
+  ],
+  "skills": [
+    "*Flutter",
+    "*Node.js",
+    "*Python",
+    "*Go",
+    "*AWS",
+    "*Cloud Architecture",
+    "IA Generativa",
+    "Gemini API",
+    "GCP",
+    "Azure",
+    "Dart",
+    "Kotlin",
+    "Swift",
+    "C#",
+    ".NET Core",
+    "Java",
+    "Spring Boot",
+    "Angular",
+    "TypeScript",
+    "Serverless",
+    "Lambda",
+    "ECS",
+    "S3",
+    "API Gateway",
+    "Firebase",
+    "MongoDB",
+    "Firestore",
+    "SQL Server",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "RabbitMQ",
+    "OpenCV",
+    "GitHub Actions",
+    "Jenkins",
+    "AWS CodePipeline",
+    "Codemagic",
+    "Bitrise",
+    "Azure Pipelines",
+    "CloudWatch",
+    "Splunk",
+    "Grafana",
+    "Prometheus",
+    "AppDynamics",
+    "Crashlytics",
+    "BigQuery",
+    "Scrum",
+    "Kanban"
+  ],
+  "degree": [
+    {
+      "start": "Fev/2025",
+      "end": "Ago/2025",
+      "title": "MBA Arquitetura de Soluções",
+      "institution": "Anhanguera",
+      "description": "Arquitetura de sistemas distribuídos e multi-cloud (AWS, GCP, Azure), microsserviços, padrões de design e decisões de arquitetura orientadas a custo, escalabilidade e compliance regulatório.",
+      "skills": "Arquitetura de Soluções, Sistemas Distribuídos, Microsserviços, Multi-cloud, AWS, GCP, Azure, Padrões de Design, Escalabilidade, Compliance"
+    },
+    {
+      "start": "Jul/2024",
+      "end": "Fev/2025",
+      "title": "MBA Ciência de Dados e Inteligência Artificial",
+      "institution": "Anhanguera",
+      "description": "Machine learning, engenharia de dados e modelos de IA generativa aplicados a produtos, incluindo estratégias de custo, latência e acurácia entre diferentes camadas de modelo.",
+      "skills": "Ciência de Dados, Inteligência Artificial, Machine Learning, Engenharia de Dados, IA Generativa"
+    },
+    {
+      "start": "Jul/2011",
+      "end": "Dez/2013",
+      "title": "Sistemas para Internet",
+      "institution": "Uninove",
+      "description": "Formação em desenvolvimento web, banco de dados e fundamentos de engenharia de software.",
+      "skills": "Desenvolvimento Web, Banco de Dados, Introdução à Programação, Engenharia de Software, Fundamentos de Sistemas de Informação, Experiência do Usuário, Marketing Digital"
+    },
+    {
+      "start": "Jan/2006",
+      "end": "Dez/2006",
+      "title": "Departamento Pessoal",
+      "institution": "Senac",
+      "description": "Formação técnica em rotinas de departamento pessoal e finanças, com noções de gestão administrativa.",
+      "skills": "Departamento Pessoal, Folha de Pagamento, Admissão e Desligamento, Benefícios, Legislação Trabalhista, Legislação Previdenciária"
+    },
+    {
+      "start": "Jan/2001",
+      "end": "Dez/2003",
+      "title": "Eletroeletrônica",
+      "institution": "SENAI",
+      "description": "Curso de aprendizagem industrial com formação em eletroeletrônica, incluindo fundamentos de eletricidade, eletrônica e manutenção de equipamentos.",
+      "skills": "Eletroeletrônica, Eletricidade, Eletrônica, Manutenção de Equipamentos"
+    }
+  ],
+  "courses": [],
+  "coursess": [
+    {
+      "title": "AWS Solution Architect",
+      "institution": "Udemy"
+    },
+    {
+      "title": "SCRUM",
+      "institution": "Udemy"
+    },
+    {
+      "title": "Swift",
+      "institution": "Udemy"
+    },
+    {
+      "title": "Kotlin",
+      "institution": "Udemy"
+    },
+    {
+      "title": "Node.js",
+      "institution": "Udemy"
+    },
+    {
+      "title": "Git",
+      "institution": "Udemy"
+    },
+    {
+      "title": "Python",
+      "institution": "Udemy"
+    },
+    {
+      "title": "--Administração de Pessoal",
+      "institution": "SENAC"
+    },
+    {
+      "title": "--Manutenção de Microcomputadores",
+      "institution": "SOS Computadores"
+    }
+  ],
+  "certifications": []
+}
