@@ -617,7 +617,6 @@ body {
     font-size: 18px;
     display: flex;
     align-items: center;
-    justify-content: center;
     cursor: pointer;
     transition: all 0.15s ease-in-out;
 }
