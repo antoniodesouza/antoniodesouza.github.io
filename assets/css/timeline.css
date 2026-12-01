@@ -747,3 +747,48 @@ body.theme-dark .timeline-menu-btn.active {
     background: #7367f0;
     color: #fff;
 }
+.card-description .desc-list {
+    margin: 0;
+    padding-left: 18px;
+    text-align: left;
+}
+
+.card-description .desc-list li {
+    margin-bottom: 3px;
+}
+
+.card-apps {
+    margin-top: 10px;
+}
+
+.card-app {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    margin-bottom: 8px;
+}
+
+.card-app-name {
+    font-weight: bold;
+}
+
+.card-app-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.card-app .store-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #7367f0;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.card-app .store-link:hover {
+    color: #5e50ee;
+    text-decoration: underline;
+}

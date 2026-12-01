@@ -1,0 +1,280 @@
+        * {
+            font-family: Arial;
+            text-decoration: none;
+            color: #000;
+        }
+
+        body {
+            width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 12px;
+        }
+
+        .name {
+            margin: 0;
+            padding: 0;
+        }
+
+        fieldset {
+            border: none;
+            border-top: 1px solid #DDD;
+            padding: 10px;
+            margin: 0;
+            margin-top: 28px;
+        }
+
+        fieldset>div,
+        .table {
+            width: 100%;
+            display: table;
+            table-layout: fixed;
+        }
+
+
+        fieldset>div>div,
+        .table>div {
+            display: table-cell;
+            width: auto;
+            padding-left: 10px;
+        }
+
+        .nocolumn>div {
+            display: block;
+            width: auto;
+        }
+
+        .nocolumn>div:last-child {
+            margin-top: 15px;
+        }
+
+
+        legend {
+            font-size: 18px;
+            font-weight: bold;
+            padding: 0 10px;
+            margin-bottom: -8px;
+        }
+
+        i {
+            display: inline-block;
+            font-size: 10px;
+        }
+
+        .specialties {
+            font-size: 10px;
+            color: #666;
+        }
+
+        .col25 {
+            width: 25%;
+        }
+
+        .col50 {
+            width: 50%;
+        }
+
+        .entry {
+            position: relative;
+            padding-left: 0;
+            margin-bottom: 18px;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry::before {
+            content: "";
+            position: absolute;
+            left: -10px;
+            top: 5px;
+            width: 4px;
+            height: 4px;
+            border-radius: 2px;
+            background-color: rgba(0, 0, 0, 1);
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .entry-header b {
+            font-size: 13px;
+        }
+
+        .entry-date {
+            font-size: 10px;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .entry-sub {
+            font-size: 11px;
+            color: #444;
+            margin-top: 1px;
+        }
+
+        .entry-desc {
+            margin-top: 4px;
+            line-height: 1.4;
+        }
+
+        .desc-list {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .desc-list li {
+            margin-bottom: 2px;
+        }
+
+        .entry i {
+            display: block;
+            margin-top: 4px;
+            color: #666;
+        }
+
+
+        #ProfileBox {
+            border-top: none;
+            margin-top: 0;
+        }
+
+        #PersonalInfo {
+            display: block;
+        }
+
+        #PersonalInfo .profile-name {
+            display: block;
+            width: auto;
+            padding-left: 0;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        #PersonalInfo .table {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        #PersonalInfo .profile-left {
+            display: block;
+            width: auto;
+            padding-left: 0;
+        }
+
+        #PersonalInfo .profile-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #PersonalInfo .headline {
+            font-size: 14px;
+        }
+
+        #PersonalInfo .specialties {
+            display: block;
+            margin-top: 3px;
+        }
+
+        #PersonalInfo .contacts {
+            display: block;
+            width: 200px;
+            padding-left: 0;
+            text-align: right;
+            line-height: 1.7;
+        }
+
+        #PersonalInfo #qrcodeBlock {
+            display: block;
+            width: 70px;
+            padding-left: 0;
+        }
+
+        #PersonalInfo .description {
+            display: block;
+            width: auto;
+            margin-top: 16px;
+            padding-left: 10px;
+            line-height: 1.4;
+        }
+
+
+        #qrcode {
+            background-color: white;
+        }
+
+        .cv-menu {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background: #fff;
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .cv-menu-btn {
+            width: 40px;
+            height: 40px;
+            border: none;
+            border-radius: 6px;
+            background: #e9ecef;
+            color: #adb5bd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.15s ease-in-out;
+        }
+
+        .cv-menu-btn svg {
+            display: block;
+        }
+
+        .cv-menu-btn:hover {
+            background: #dee2e6;
+        }
+
+        .cv-menu-btn.active {
+            background: #7367f0;
+            color: #fff;
+        }
+
+        body.hide-tags .entry>i,
+        body.hide-description .entry-desc,
+        body.hide-description #PersonalInfo .description {
+            display: none !important;
+        }
+
+        @media print {
+            .cv-menu {
+                display: none !important;
+            }
+        }
+
+        @media screen and (max-width:768px) {
+            .cv-menu {
+                top: 10px;
+                right: 10px;
+                gap: 5px;
+                padding: 5px;
+            }
+
+            .cv-menu-btn {
+                width: 34px;
+                height: 34px;
+            }
+        }
