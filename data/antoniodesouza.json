@@ -103,7 +103,7 @@
       "start": "Ago/2014",
       "end": "Fev/2016",
       "employer": "VMX 360º",
-      "title": "Mobile Software Engineer",
+      "title": "Fullstack Developer",
       "description": [
         "Apps nativos iOS (Objective-C e Swift) e Android (Java) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
         "Atuação no BFF em C#/.NET, Node.js e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
@@ -114,7 +114,7 @@
       "start": "Mar/2014",
       "end": "Ago/2014",
       "employer": "Agência Vision",
-      "title": "Mobile Software Engineer",
+      "title": "Desenvolvedor Mobile",
       "description": [
         "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
         "Desenvolvimento de backend e APIs em C#/.NET (Web API e Entity Framework), Node.js e Python, com bancos SQL Server, MySQL e Oracle."
@@ -125,7 +125,7 @@
       "start": "Jul/2012",
       "end": "Fev/2014",
       "employer": "Wappa Brasil",
-      "title": "Mobile Software Engineer",
+      "title": "Desenvolvedor Mobile",
       "description": [
         "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry.",
         "Desenvolvimento de backend e web services em C#/.NET, Node.js, Python e Java com Hibernate, com bancos SQL Server, Oracle e MySQL."
