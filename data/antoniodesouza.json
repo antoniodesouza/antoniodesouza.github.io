@@ -54,7 +54,7 @@
         "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
         "Evolução de apps nativos e APIs, com CI/CD e observabilidade."
       ],
-      "skills": "AWS, GCP, Azure, C#, .NET Core, Java, Python, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
+      "skills": "AWS, GCP, Azure, C#, .NET, .NET Core, Java, Python, Node.js, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
         {
           "name": "Banco Itaú",
@@ -78,7 +78,7 @@
         "Evolução de apps nativos iOS e Android e de APIs, com CI/CD e acompanhamento de métricas de entrega.",
         "Estruturação de programas de mentoria e formação de novos talentos."
       ],
-      "skills": "iOS, Swift, Android, Kotlin, C#, Web API, Node.js, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines",
+      "skills": "iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines",
       "apps": [
         {
           "name": "modalmais",
@@ -97,7 +97,7 @@
         "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) integrados a APIs em C#/.NET.",
         "Integração com bancos relacionais (SQL Server, MySQL, PostgreSQL) e NoSQL (MongoDB)."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Node.js, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
     },
     {
       "start": "Ago/2014",
@@ -108,7 +108,7 @@
         "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
         "Integração com APIs em C#/.NET e Node.js e persistência em SQL Server, MySQL, Oracle e MongoDB."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Kotlin, C#, .NET, React, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Kotlin, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
     {
       "start": "Mar/2014",
@@ -119,7 +119,7 @@
         "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
         "Integração via Web API em C#/.NET com Entity Framework e bancos SQL Server, MySQL e Oracle."
       ],
-      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, PhoneGap, Cordova, PWA, WebAPI, SQL, MySQL, Oracle, Entity Framework"
+      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, React Native, Node.js, PhoneGap, Cordova, PWA, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
     {
       "start": "Jul/2012",
@@ -130,7 +130,7 @@
         "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry.",
         "Backend em C#/.NET e Java com Hibernate e bancos SQL Server, Oracle e MySQL."
       ],
-      "skills": "iOS, Objective-C, Android, Java, Python, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
+      "skills": "iOS, Objective-C, Android, Java, Python, Node.js, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
       "apps": [
         {
           "name": "Wappa Táxi",
@@ -145,10 +145,10 @@
       "employer": "Devpartner",
       "title": "Engenheiro de Software",
       "description": [
-        "Soluções web e mobile para diversos clientes, com múltiplas tecnologias: C#/.NET (Entity Framework), ASP Clássico, Java, PHP e Python.",
+        "Soluções web e mobile para diversos clientes, com múltiplas tecnologias: C#/.NET (Entity Framework), ASP Clássico, Java, PHP, Python e Node.js.",
         "Modelagem e consultas em SQL Server, MySQL e Oracle."
       ],
-      "skills": "C#, .NET, ASP Classico, Java, PHP, Python, SQL Server, MySQL, SQL, Oracle, Entity Framework"
+      "skills": "C#, .NET, ASP Classico, Java, PHP, Python, Node.js, SQL Server, MySQL, SQL, Oracle, Entity Framework"
     }
   ],
   "skills": [
