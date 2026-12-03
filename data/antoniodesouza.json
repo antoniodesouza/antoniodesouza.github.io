@@ -105,10 +105,10 @@
       "employer": "VMX 360º",
       "title": "Mobile Software Engineer",
       "description": [
-        "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
+        "Apps nativos iOS (Objective-C e Swift) e Android (Java) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
         "Atuação no BFF em C#/.NET, Node.js e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Kotlin, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Python, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
     {
       "start": "Mar/2014",
@@ -117,7 +117,7 @@
       "title": "Mobile Software Engineer",
       "description": [
         "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
-        "Atuação no BFF em C#/.NET (Web API e Entity Framework), Node.js e Python, com bancos SQL Server, MySQL e Oracle."
+        "Desenvolvimento de backend e APIs em C#/.NET (Web API e Entity Framework), Node.js e Python, com bancos SQL Server, MySQL e Oracle."
       ],
       "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, PhoneGap, Cordova, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
@@ -128,7 +128,7 @@
       "title": "Mobile Software Engineer",
       "description": [
         "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry.",
-        "Atuação no BFF em C#/.NET, Node.js e Python, além de backend em Java com Hibernate, com bancos SQL Server, Oracle e MySQL."
+        "Desenvolvimento de backend e web services em C#/.NET, Node.js, Python e Java com Hibernate, com bancos SQL Server, Oracle e MySQL."
       ],
       "skills": "iOS, Objective-C, Android, Java, Python, Node.js, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
       "apps": [
@@ -145,7 +145,7 @@
       "employer": "Devpartner",
       "title": "Engenheiro de Software",
       "description": [
-        "Soluções web e mobile para diversos clientes, com atuação no BFF em PHP e ASP 3.0 (Clássico), além de C#/.NET (Entity Framework), Java e Python.",
+        "Soluções web e mobile para diversos clientes, com desenvolvimento de backend e web services em PHP e ASP 3.0 (Clássico), além de C#/.NET (Entity Framework), Java e Python.",
         "Modelagem e consultas em SQL Server, MySQL e Oracle."
       ],
       "skills": "C#, .NET, ASP 3.0, Java, PHP, Python, SQL Server, MySQL, SQL, Oracle, Entity Framework"
