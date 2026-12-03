@@ -154,16 +154,13 @@ function personalinfo(data) {
 
   var mail = "?subject=Contato Profissional&body=";
 
-  var specialtiesHtml = "<br/><br/><h4>" + (user.includes("en") ? "Specialties" : "Especialidades") + "</h4>";
-  data.skills
+  var specialties = data.skills
     .map((e)=>e.toLowerCase().trim())
     .filter((e)=>e.startsWith("*"))
-    .forEach((element) => {
-      specialtiesHtml +=
-        "<span class='skill badge bg-secondary text-white'>" +
-        element.replace("*","") +
-        "</span>";
-    });
+    .map((e)=>e.slice(1));
+  var specialtiesHtml = specialties.length
+    ? "<br/><br/><h4>" + (user.includes("en") ? "Specialties" : "Especialidades") + "</h4>" + renderSkillBadges(specialties)
+    : "";
 
   var contactInfo =
     "<br/><br/>" +
@@ -278,6 +275,32 @@ function storeIcon(path){
   return "<svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='" + path + "'/></svg>";
 }
 
+var skillCategories = [
+  // Backend
+  [".net", ".net core", "asp classico", "c#", "claude api", "entity framework", "gemini api", "go", "hibernate", "java", "langchain", "langgraph", "mcp", "microsserviços", "node.js", "openai api", "php", "python", "rabbitmq", "spring boot", "web api", "webapi"],
+  // Frontend
+  ["android", "angular", "blackberry", "cordova", "dart", "electron", "flutter", "ios", "javascript", "jetpack compose", "kotlin", "mvvm", "objective-c", "phonegap", "pwa", "react", "react native", "swift", "typescript"],
+  // Banco de dados
+  ["banco de dados", "bigquery", "dynamodb", "firestore", "mongodb", "mysql", "oracle", "pgvector", "postgresql", "rds", "redis", "sql", "sql server"],
+  // Cloud
+  ["aws", "aws codepipeline", "azure", "azure pipelines", "cloud architecture", "firebase", "gcp", "multi-cloud", "serverless"]
+];
+var skillOrder = new Map(skillCategories.flatMap((skills, index) => skills.map((skill) => [skill, index])));
+
+function renderSkillBadges(skills) {
+  var other = skillCategories.length;
+  return skills
+    .map((skill) => skill.trim().toLowerCase())
+    .filter(Boolean)
+    .sort()
+    .sort((a, b) => (skillOrder.get(a) ?? other) - (skillOrder.get(b) ?? other))
+    .map(function (tag) {
+      var text = $("<span>").text(tag).html();
+      return "<span class='skill badge bg-secondary text-white'>" + text + "</span>";
+    })
+    .join("");
+}
+
 function CardExperience(obj, direction){
 
   var div =
@@ -287,18 +310,7 @@ function CardExperience(obj, direction){
     obj.employer +
     "</i><br/><div style='padding-bottom: 10px'></div>";
 
-    var tags = "";
-
-    var skillsItem = obj
-    .skills
-    .split(",")
-    .map((e)=> e.toLowerCase().trim())
-    .sort();
-
-    $(skillsItem).each(function (index2, obj2) {
-      tags +=
-        "<span class='skill badge bg-secondary text-white'>" + obj2 + "</span>";
-    });
+    var tags = renderSkillBadges((obj.skills || "").split(","));
 
     var appsHtml = "";
     (obj.apps || []).forEach(function (app) {
@@ -343,13 +355,7 @@ function CardDegree(obj, direction){
 
     var description = obj.description ? "<div class='card-description'>" + descHtml(obj.description) + "</div>" : "";
 
-    var tags = "";
-    if(obj.skills){
-      obj.skills.split(",").map((e)=> e.toLowerCase().trim()).sort().forEach(function (s) {
-        tags += "<span class='skill badge bg-secondary text-white'>" + s + "</span>";
-      });
-      tags = "<div class='card-tags'>" + tags + "</div>";
-    }
+    var tags = obj.skills ? "<div class='card-tags'>" + renderSkillBadges(obj.skills.split(",")) + "</div>" : "";
 
     var item = htmlItem.replace('class="timeline-item"', 'class="timeline-item type-degree"');
           item = item.replace(/<!--body-->/, div + description + tags);
