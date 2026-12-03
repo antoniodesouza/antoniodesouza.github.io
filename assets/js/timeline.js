@@ -174,7 +174,7 @@ function personalinfo(data) {
     ( data.linkedin != undefined ? "<br/><a href='http://" + data.linkedin + "' target='_blank'><img src='assets/img/linkedin.png' /> linkedin</a>" : "" ) +
     // "<a href='../curriculo/?" + user + "' target='_blank'><img src='assets/img/file.png' /> curriculo</a>" +
     "<br/><br/><a href='curriculo/classico/' target='_blank'><img src='assets/img/file.png' /> " + (user.includes("en") ? "resume" : "curriculo") + "</a>" +
-    " &nbsp; <a href='curriculo/classico/antoniodesouza.classico.pdf' target='_blank'>PDF</a>" +
+    " &nbsp; <a href='curriculo/classico/antoniodesouza.pdf' target='_blank'>PDF</a>" +
     "</div>";
 
     //contactInfo = "<span class='skill badge bg-secondary text-white'>teste</span>";

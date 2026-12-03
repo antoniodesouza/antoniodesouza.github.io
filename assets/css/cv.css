@@ -78,21 +78,11 @@
             position: relative;
             padding-left: 0;
             margin-bottom: 18px;
+            break-inside: avoid;
         }
 
         .entry:last-child {
             margin-bottom: 0;
-        }
-
-        .entry::before {
-            content: "";
-            position: absolute;
-            left: -10px;
-            top: 5px;
-            width: 4px;
-            height: 4px;
-            border-radius: 2px;
-            background-color: rgba(0, 0, 0, 1);
         }
 
         .entry-header {
@@ -125,7 +115,8 @@
 
         .desc-list {
             margin: 0;
-            padding-left: 18px;
+            padding-left: 0;
+            list-style: none;
         }
 
         .desc-list li {
