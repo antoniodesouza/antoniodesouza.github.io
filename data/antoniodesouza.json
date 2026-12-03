@@ -2,7 +2,7 @@
   "name": "Antonio de Souza",
   "avatar": "https://avatars.githubusercontent.com/u/1105363?v=4",
   "title": "Staff Software Engineer",
-  "description": "Staff Software Engineer com mais de 15 anos de experiência em produtos digitais e financeiros de alto volume transacional e compliance regulatório. Atuação em liderança técnica e arquitetura multi-cloud (AWS, GCP, Azure), apps nativos e multiplataforma, APIs, CI/CD e observabilidade. Hoje foco em IA generativa aplicada a produto: pipelines multimodais de extração com Claude, OpenAI e Gemini, governança de prompts, agentes (MCP, LangChain, LangGraph), RAG e práticas de desenvolvimento agêntico.",
+  "description": "Staff Software Engineer com mais de 18 anos de experiência em engenharia de software, com atuação em arquitetura de sistemas e liderança técnica de produtos digitais e financeiros. No Itaú Unibanco, liderei iniciativas de arquitetura multi-cloud para produtos de alto volume transacional sob requisitos de LGPD e PCI DSS. Hoje, no Desrotulando, lidero a evolução de apps, APIs e dados e aplico IA generativa à automação da publicação de produtos.",
   "email": "contato@antoniodesouza.com.br",
   "website": "www.antoniodesouza.com.br",
   "linkedin": "br.linkedin.com/in/antoniodesouza",
@@ -31,13 +31,9 @@
       "employer": "Desrotulando",
       "title": "Staff Software Engineer",
       "description": [
-        "Liderança técnica e arquitetura do ecossistema de produto: app, APIs, painel administrativo e dados, da captura no app à operação em produção.",
-        "Apps nativos iOS (Swift), Android (Kotlin) e Flutter (Dart) e APIs em Go, Node.js e Python, com infraestrutura serverless em AWS, GCP e Firebase.",
-        "Liberação automatizada de produtos com Anthropic Message Batches e modo sombra: 93% publicados direto e 3% para revisão humana, a cerca de US$ 0,0115 por produto.",
-        "Governança de IA no back-office: prompts versionados, testes com imagens reais, telemetria de tokens, auditoria e revisão humana.",
-        "Agentes de IA e análise de dados com Python e consulta ao BigQuery via MCP.",
-        "Desenvolvimento agêntico em múltiplos repositórios: AGENTS.md, skills, especificações versionadas e Graphify/MCP.",
-        "Bancos MySQL, PostgreSQL, DynamoDB, Redis e Firestore; CI/CD com GitHub Actions, Jenkins, Azure Pipelines, AWS CodePipeline, Codemagic e Bitrise."
+        "Automação da publicação de produtos com IA generativa: 93% publicados diretamente e 3% encaminhados para revisão humana.",
+        "Liderança técnica de apps, APIs, painel administrativo e dados, com arquitetura serverless em AWS, GCP e Firebase.",
+        "Governança de IA com prompts versionados, auditoria e revisão humana, além de agentes com acesso ao BigQuery via MCP."
       ],
       "skills": "Gemini API, IA Generativa, OpenCV, AWS, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, .NET Core, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
@@ -54,12 +50,9 @@
       "employer": "Itaú Unibanco",
       "title": "Tech Lead | Software Architect",
       "description": [
-        "Liderança técnica de produtos estratégicos de alta visibilidade e volume transacional, incluindo design system corporativo.",
-        "Definição de arquitetura, padrões de código e evolução multi-cloud (AWS, GCP e Azure) sob exigências de compliance regulatório (LGPD e PCI-DSS).",
-        "Apps nativos Android (Kotlin e Jetpack Compose) e iOS (Swift), APIs com Java/Spring Boot e C#/.NET Core e front-end em Angular, com Clean Architecture, MVVM e bancos como MySQL.",
-        "Observabilidade com Splunk, Grafana/Prometheus e AppDynamics.",
-        "CI/CD de apps, backends e BFFs com Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions e Bitbucket Pipelines.",
-        "Mentoria de squads multidisciplinares."
+        "Liderança técnica de produtos de alto volume transacional e do design system corporativo, com mentoria de squads.",
+        "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
+        "Evolução de apps nativos e APIs, com CI/CD e observabilidade."
       ],
       "skills": "AWS, GCP, Azure, C#, .NET Core, Java, Spring Boot, Angular, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
@@ -81,10 +74,8 @@
       "employer": "Modalmais",
       "title": "Tech Lead | Mobile Software Engineer",
       "description": [
-        "Liderança técnica de squads de produtos digitais de alta performance em investimentos e banking.",
-        "Apps nativos iOS (Swift) e Android (Kotlin) e APIs em C#/.NET Core, Java e Node.js, com bancos como MySQL.",
-        "CI/CD de apps, backends e BFFs com Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions e Bitbucket Pipelines.",
-        "Definição e acompanhamento de métricas técnicas e de produto (velocity, cycle time, deployment frequency), com Scrum e Kanban.",
+        "Liderança técnica de squads de investimentos e banking digital.",
+        "Evolução de apps nativos iOS e Android e de APIs, com CI/CD e acompanhamento de métricas de entrega.",
         "Estruturação de programas de mentoria e formação de novos talentos."
       ],
       "skills": "iOS, Swift, Android, Kotlin, C#, Web API, Node.js, Scrum, Kanban, Java, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines",
