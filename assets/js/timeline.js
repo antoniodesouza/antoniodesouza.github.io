@@ -282,7 +282,7 @@ var skillCategories = [
   // Cloud
   ["api gateway", "aws", "aws codepipeline", "azure", "azure pipelines", "cloud architecture", "cloudwatch", "ecs", "firebase", "gcp", "lambda", "multi-cloud", "s3", "serverless"],
   // Backend
-  [".net", ".net core", "asp classico", "c#", "entity framework", "go", "hibernate", "java", "microsserviços", "node.js", "php", "python", "rabbitmq", "spring boot", "web api", "webapi"],
+  [".net", ".net core", "asp 3.0", "asp classico", "c#", "entity framework", "go", "hibernate", "java", "microsserviços", "node.js", "php", "python", "rabbitmq", "spring boot", "web api", "webapi"],
   // Frontend
   ["android", "angular", "blackberry", "cordova", "dart", "electron", "flutter", "ios", "javascript", "jetpack compose", "kotlin", "mvvm", "objective-c", "phonegap", "pwa", "react", "react native", "swift", "typescript"],
   // DB

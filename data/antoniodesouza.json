@@ -54,7 +54,7 @@
         "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
         "Evolução de apps nativos e APIs, com CI/CD e observabilidade."
       ],
-      "skills": "AWS, GCP, Azure, C#, .NET, .NET Core, Java, Python, Node.js, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
+      "skills": "AWS, GCP, Azure, C#, .NET, .NET Core, Java, Python, Node.js, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
         {
           "name": "Banco Itaú",
@@ -75,10 +75,10 @@
       "title": "Tech Lead | Mobile Software Engineer",
       "description": [
         "Liderança técnica de squads de investimentos e banking digital.",
-        "Evolução de apps nativos iOS e Android e de APIs, com CI/CD e acompanhamento de métricas de entrega.",
+        "Evolução de apps nativos iOS e Android e de BFFs em C#/.NET, .NET Core, Node.js e Python, com CI/CD e acompanhamento de métricas de entrega.",
         "Estruturação de programas de mentoria e formação de novos talentos."
       ],
-      "skills": "iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, Bitbucket Pipelines",
+      "skills": "iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
         {
           "name": "modalmais",
@@ -94,7 +94,7 @@
       "title": "Tech Lead | Mobile Software Engineer",
       "description": [
         "Liderança técnica de squad mobile em produto de conta digital, da arquitetura à entrega, em ambiente de alta velocidade e missão crítica.",
-        "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) integrados a APIs em C#/.NET.",
+        "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin), com atuação no BFF em C#/.NET, Node.js e Python.",
         "Integração com bancos relacionais (SQL Server, MySQL, PostgreSQL) e NoSQL (MongoDB)."
       ],
       "skills": "iOS, Objective-C, Swift, Android, Java, Python, Node.js, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
@@ -106,7 +106,7 @@
       "title": "Mobile Software Engineer",
       "description": [
         "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
-        "Integração com APIs em C#/.NET e Node.js e persistência em SQL Server, MySQL, Oracle e MongoDB."
+        "Atuação no BFF em C#/.NET, Node.js e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
       ],
       "skills": "iOS, Objective-C, Swift, Android, Java, Python, Kotlin, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
@@ -117,9 +117,9 @@
       "title": "Mobile Software Engineer",
       "description": [
         "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
-        "Integração via Web API em C#/.NET com Entity Framework e bancos SQL Server, MySQL e Oracle."
+        "Atuação no BFF em C#/.NET (Web API e Entity Framework), Node.js e Python, com bancos SQL Server, MySQL e Oracle."
       ],
-      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, React Native, Node.js, PhoneGap, Cordova, PWA, WebAPI, SQL, MySQL, Oracle, Entity Framework"
+      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, PhoneGap, Cordova, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
     {
       "start": "Jul/2012",
@@ -128,7 +128,7 @@
       "title": "Mobile Software Engineer",
       "description": [
         "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry.",
-        "Backend em C#/.NET e Java com Hibernate e bancos SQL Server, Oracle e MySQL."
+        "Atuação no BFF em C#/.NET, Node.js e Python, além de backend em Java com Hibernate, com bancos SQL Server, Oracle e MySQL."
       ],
       "skills": "iOS, Objective-C, Android, Java, Python, Node.js, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
       "apps": [
@@ -145,10 +145,10 @@
       "employer": "Devpartner",
       "title": "Engenheiro de Software",
       "description": [
-        "Soluções web e mobile para diversos clientes, com múltiplas tecnologias: C#/.NET (Entity Framework), ASP Clássico, Java, PHP, Python e Node.js.",
+        "Soluções web e mobile para diversos clientes, com atuação no BFF em PHP e ASP 3.0 (Clássico), além de C#/.NET (Entity Framework), Java e Python.",
         "Modelagem e consultas em SQL Server, MySQL e Oracle."
       ],
-      "skills": "C#, .NET, ASP Classico, Java, PHP, Python, Node.js, SQL Server, MySQL, SQL, Oracle, Entity Framework"
+      "skills": "C#, .NET, ASP 3.0, Java, PHP, Python, SQL Server, MySQL, SQL, Oracle, Entity Framework"
     }
   ],
   "skills": [
