@@ -275,15 +275,18 @@ function storeIcon(path){
   return "<svg viewBox='0 0 24 24' width='18' height='18' fill='currentColor' aria-hidden='true'><path d='" + path + "'/></svg>";
 }
 
+// ordem dos grupos; o que não estiver listado cai em Others, no fim
 var skillCategories = [
+  // IA
+  ["ciência de dados", "claude api", "gemini api", "ia generativa", "inteligência artificial", "langchain", "langgraph", "machine learning", "mcp", "openai api", "opencv", "rag"],
+  // Cloud
+  ["api gateway", "aws", "aws codepipeline", "azure", "azure pipelines", "cloud architecture", "cloudwatch", "ecs", "firebase", "gcp", "lambda", "multi-cloud", "s3", "serverless"],
   // Backend
-  [".net", ".net core", "asp classico", "c#", "claude api", "entity framework", "gemini api", "go", "hibernate", "java", "langchain", "langgraph", "mcp", "microsserviços", "node.js", "openai api", "php", "python", "rabbitmq", "spring boot", "web api", "webapi"],
+  [".net", ".net core", "asp classico", "c#", "entity framework", "go", "hibernate", "java", "microsserviços", "node.js", "php", "python", "rabbitmq", "spring boot", "web api", "webapi"],
   // Frontend
   ["android", "angular", "blackberry", "cordova", "dart", "electron", "flutter", "ios", "javascript", "jetpack compose", "kotlin", "mvvm", "objective-c", "phonegap", "pwa", "react", "react native", "swift", "typescript"],
-  // Banco de dados
-  ["banco de dados", "bigquery", "dynamodb", "firestore", "mongodb", "mysql", "oracle", "pgvector", "postgresql", "rds", "redis", "sql", "sql server"],
-  // Cloud
-  ["aws", "aws codepipeline", "azure", "azure pipelines", "cloud architecture", "firebase", "gcp", "multi-cloud", "serverless"]
+  // DB
+  ["banco de dados", "bigquery", "dynamodb", "firestore", "mongodb", "mysql", "oracle", "pgvector", "postgresql", "rds", "redis", "sql", "sql server"]
 ];
 var skillOrder = new Map(skillCategories.flatMap((skills, index) => skills.map((skill) => [skill, index])));
 
