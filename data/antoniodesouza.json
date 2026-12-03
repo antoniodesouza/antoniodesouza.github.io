@@ -35,7 +35,7 @@
         "Liderança técnica de apps, APIs, painel administrativo e dados, com arquitetura serverless em AWS, GCP e Firebase.",
         "Governança de IA com prompts versionados, auditoria e revisão humana, além de agentes com acesso ao BigQuery via MCP."
       ],
-      "skills": "Gemini API, IA Generativa, OpenCV, AWS, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, .NET Core, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
+      "skills": "Gemini API, IA Generativa, OpenCV, AWS, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
         {
           "ios": "https://apps.apple.com/br/app/desrotulando/id1071285904",
