@@ -54,7 +54,7 @@
         "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
         "Evolução de apps nativos e APIs, com CI/CD e observabilidade."
       ],
-      "skills": "AWS, GCP, Azure, C#, .NET Core, Java, Spring Boot, Angular, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
+      "skills": "AWS, GCP, Azure, C#, .NET Core, Java, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, Jetpack Compose, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
         {
           "name": "Banco Itaú",
@@ -108,7 +108,7 @@
         "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
         "Integração com APIs em C#/.NET e Node.js e persistência em SQL Server, MySQL, Oracle e MongoDB."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Kotlin, C#, .NET, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Kotlin, C#, .NET, React, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
     {
       "start": "Mar/2014",
@@ -119,7 +119,7 @@
         "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
         "Integração via Web API em C#/.NET com Entity Framework e bancos SQL Server, MySQL e Oracle."
       ],
-      "skills": "iOS, Objective-C, Android, Java, C#, .NET, WebAPI, SQL, MySQL, Oracle, Entity Framework"
+      "skills": "iOS, Objective-C, Android, Java, C#, .NET, React, Node.js, PhoneGap, Cordova, PWA, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
     {
       "start": "Jul/2012",
