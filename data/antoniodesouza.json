@@ -31,7 +31,7 @@
       "employer": "Desrotulando",
       "title": "Staff Software Engineer",
       "description": [
-        "Automação da publicação de produtos com IA generativa: 93% publicados diretamente e 3% encaminhados para revisão humana.",
+        "Automação da publicação de produtos com IA generativa: 97% publicados diretamente e 3% encaminhados para revisão humana.",
         "Liderança técnica de apps, APIs, painel administrativo e dados, com arquitetura serverless em AWS, GCP e Firebase.",
         "Governança de IA com prompts versionados, auditoria e revisão humana, além de agentes com acesso ao BigQuery via MCP."
       ],

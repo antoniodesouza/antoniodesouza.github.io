@@ -57,7 +57,8 @@
         .row .date { color: #4b5563; font-size: 14px; white-space: nowrap; }
         .row .role { font-weight: bold; color: #111827; }
         .row .desc { margin-top: 1px; }
-        .row .desc ul { margin: 0; padding-left: 18px; }
+        .row .desc ul { margin: 0; padding-left: 13px; }
+        .row .desc li::marker { color: #9ca3af; font-size: .8em; }
         .row .desc li { margin-bottom: 2px; }
 
         @media (max-width: 640px) {
@@ -109,7 +110,7 @@
                     + "<div class='meta'><div class='org'>" + esc(e[orgKey]) + "</div>"
                     + "<div class='date'>" + esc(fmtDate(e.start)) + " – " + esc(fmtDate(e.end)) + "</div></div>"
                     + "<div><div class='role'>" + esc(e.title) + "</div>"
-                    + (e.description ? "<div class='desc'>" + (Array.isArray(e.description) ? "<ul>" + e.description.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : esc(e.description)) + "</div>" : "")
+                    + (e.description ? "<div class='desc'>" + "<ul>" + [].concat(e.description).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></div>" : "")
                     + "</div></div>";
             }).join("");
         }
