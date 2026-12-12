@@ -3,6 +3,7 @@
   "avatar": "https://avatars.githubusercontent.com/u/1105363?v=4",
   "title": "Staff Software Engineer",
   "description": "Staff Software Engineer com mais de 18 anos de experiência em engenharia de software. Atuei com front-end, back-end, desenvolvimento full stack, arquitetura em nuvem e IA generativa, além de liderar times de tecnologia em produtos digitais e financeiros.",
+  "compactDescription": "Staff Software Engineer com mais de 18 anos de experiência em engenharia de software. Atuação em front-end, back-end, desenvolvimento full stack, arquitetura em nuvem e IA generativa, liderando times de tecnologia em produtos digitais e financeiros.",
   "email": "contato@antoniodesouza.com.br",
   "website": "www.antoniodesouza.com.br",
   "linkedin": "br.linkedin.com/in/antoniodesouza",
@@ -35,6 +36,11 @@
         "Liderança técnica do app em Flutter e Dart, do painel administrativo e da plataforma de dados. Backends em Go e em TypeScript com Node.js, com arquitetura serverless em AWS, GCP e Firebase.",
         "Governança de IA com prompts versionados, auditoria e revisão humana, além de agentes com acesso ao BigQuery via MCP."
       ],
+      "compact": [
+        "Automação da publicação de produtos com extração de rótulos por IA generativa (97% automáticos e 3% em revisão humana).",
+        "Liderança técnica do app em Flutter e Dart, painel administrativo e plataforma de dados; backends em Go e TypeScript/Node.js em arquitetura serverless (AWS, GCP e Firebase).",
+        "Governança de IA com prompts versionados, auditoria e agentes com acesso ao BigQuery via MCP."
+      ],
       "skills": "Gemini API, IA Generativa, OpenCV, AWS, Cloud Architecture, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
         {
@@ -53,6 +59,11 @@
         "Liderança técnica de produtos de alto volume transacional e do design system corporativo. Mentoria de squads.",
         "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
         "Evolução de apps bancários nativos em Swift (iOS) e Kotlin (Android) e de APIs com TypeScript em Node.js. CI/CD e observabilidade."
+      ],
+      "compact": [
+        "Liderança técnica de produtos de alto volume transacional, design system corporativo e mentoria de squads.",
+        "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
+        "Evolução de apps bancários em Swift (iOS) e Kotlin (Android) e APIs em TypeScript/Node.js, com CI/CD e observabilidade."
       ],
       "skills": "AWS, Cloud Architecture, GCP, Azure, C#, .NET, .NET Core, Java, Python, Node.js, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
@@ -78,6 +89,10 @@
         "Evolução dos apps de investimentos e banking digital em Swift (iOS) e Kotlin (Android). BFFs em C# com .NET e .NET Core, TypeScript com Node.js e Python.",
         "Arquitetura na AWS, CI/CD e acompanhamento de métricas de entrega."
       ],
+      "compact": [
+        "Liderança técnica de squads e estruturação de programas de mentoria e formação de novos talentos.",
+        "Apps de investimentos e banking digital em Swift (iOS) e Kotlin (Android); BFFs em C#/.NET Core, Node.js e Python na AWS."
+      ],
       "skills": "AWS, Cloud Architecture, iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, TypeScript, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
         {
@@ -97,6 +112,10 @@
         "Desenvolvimento dos apps da conta digital para iOS (Objective-C e Swift) e Android (Java e Kotlin) e atuação no BFF que atendia os apps, em C#/.NET, Node.js com TypeScript e Python.",
         "Integração com bancos relacionais (SQL Server, MySQL, PostgreSQL) e NoSQL (MongoDB)."
       ],
+      "compact": [
+        "Liderança técnica do squad mobile da conta digital em ambiente de missão crítica, da arquitetura à entrega.",
+        "Apps iOS (Objective-C/Swift) e Android (Java/Kotlin), BFFs em C#/.NET, Node.js e Python com SQL Server, MySQL, PostgreSQL e MongoDB."
+      ],
       "skills": "iOS, Objective-C, Swift, Android, Java, Python, Node.js, TypeScript, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
     },
     {
@@ -107,6 +126,9 @@
       "description": [
         "Entrega de protótipos e módulos de captação de leads e chamadas em projetos de apps nativos para clientes de diferentes segmentos. iOS com Objective-C e Swift e Android com Java.",
         "Atuação no BFF em C#/.NET, Node.js com TypeScript e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
+      ],
+      "compact": [
+        "Apps nativos iOS (Objective-C/Swift) e Android (Java) com módulos de captação de leads e BFF em C#/.NET, Node.js e Python (SQL Server, MySQL, Oracle e MongoDB)."
       ],
       "skills": "iOS, Objective-C, Swift, Android, Java, Python, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, TypeScript, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
@@ -119,6 +141,9 @@
         "Desenvolvimento de apps para campanhas e produtos de grandes marcas como prestador de serviços, com Objective-C no iOS e Java no Android.",
         "Desenvolvimento de backend e APIs em C#/.NET (Web API e Entity Framework), Node.js com TypeScript e Python, com bancos SQL Server, MySQL e Oracle."
       ],
+      "compact": [
+        "Apps iOS (Objective-C) e Android (Java) para grandes marcas e APIs em C#/.NET (Web API/EF), Node.js e Python com SQL Server, MySQL e Oracle."
+      ],
       "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, TypeScript, PhoneGap, Cordova, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
     {
@@ -129,6 +154,9 @@
       "description": [
         "Desenvolvimento dos apps próprios para iOS (Objective-C), Android (Java) e BlackBerry, além do painel web administrativo e do site institucional.",
         "Backend e web services em C#/.NET, Node.js, Python e Java com Hibernate, com bancos SQL Server, Oracle e MySQL. TypeScript com Node.js após a estreia pública da linguagem em outubro de 2012."
+      ],
+      "compact": [
+        "Apps próprios iOS (Objective-C), Android (Java) e BlackBerry, painel administrativo e web services em C#/.NET, Node.js (com TypeScript desde out/2012), Python e Java/Hibernate."
       ],
       "skills": "iOS, Objective-C, Android, Java, Python, Node.js, TypeScript, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
       "apps": [
@@ -147,6 +175,9 @@
       "description": [
         "Soluções web e mobile para diversos clientes, com desenvolvimento de backend e web services em PHP e ASP 3.0 (Clássico), além de C#/.NET (Entity Framework), Java e Python.",
         "Modelagem e consultas em SQL Server, MySQL e Oracle."
+      ],
+      "compact": [
+        "Soluções web e mobile com backend em PHP, ASP 3.0, C#/.NET, Java e Python, e modelagem em SQL Server, MySQL e Oracle."
       ],
       "skills": "C#, .NET, ASP 3.0, Java, PHP, Python, SQL Server, MySQL, SQL, Oracle, Entity Framework"
     }
@@ -206,6 +237,7 @@
       "start": "Fev/2025",
       "end": "Ago/2025",
       "title": "MBA Arquitetura de Soluções",
+      "compactTitle": "MBA em Arquitetura de Soluções",
       "institution": "Anhanguera",
       "description": "Arquitetura de sistemas distribuídos e multi-cloud (AWS, GCP, Azure), microsserviços, padrões de design e decisões de arquitetura orientadas a custo, escalabilidade e compliance regulatório.",
       "skills": "Arquitetura de Soluções, Sistemas Distribuídos, Microsserviços, Multi-cloud, AWS, GCP, Azure, Padrões de Design, Escalabilidade, Compliance"
@@ -214,6 +246,7 @@
       "start": "Jul/2024",
       "end": "Fev/2025",
       "title": "MBA Ciência de Dados e Inteligência Artificial",
+      "compactTitle": "MBA em Ciência de Dados e Inteligência Artificial",
       "institution": "Anhanguera",
       "description": "Machine learning, engenharia de dados e modelos de IA generativa aplicados a produtos, incluindo estratégias de custo, latência e acurácia entre diferentes camadas de modelo.",
       "skills": "Ciência de Dados, Inteligência Artificial, Machine Learning, Engenharia de Dados, IA Generativa"
@@ -222,6 +255,7 @@
       "start": "Jul/2011",
       "end": "Dez/2013",
       "title": "Graduação em Sistemas para Internet",
+      "compactTitle": "Graduação em Sistemas para Internet",
       "institution": "UNINOVE",
       "description": "Formação em desenvolvimento web, banco de dados e fundamentos de engenharia de software.",
       "skills": "Desenvolvimento Web, Banco de Dados, Introdução à Programação, Engenharia de Software, Fundamentos de Sistemas de Informação, Experiência do Usuário, Marketing Digital"
@@ -231,6 +265,7 @@
       "end": "Dez/2006",
       "title": "Departamento Pessoal",
       "institution": "SENAC",
+      "compactHide": true,
       "description": "Formação técnica em rotinas de departamento pessoal e finanças, com noções de gestão administrativa.",
       "skills": "Departamento Pessoal, Folha de Pagamento, Admissão e Desligamento, Benefícios, Legislação Trabalhista, Legislação Previdenciária"
     },
@@ -238,6 +273,7 @@
       "start": "Jan/2001",
       "end": "Dez/2003",
       "title": "Curso de Aprendizagem Industrial em Eletroeletrônica",
+      "compactTitle": "Curso de Aprendizagem Industrial em Eletroeletrônica",
       "institution": "SENAI",
       "description": "Formação em eletricidade, eletrônica e manutenção de equipamentos.",
       "skills": "Eletroeletrônica, Eletricidade, Eletrônica, Manutenção de Equipamentos"

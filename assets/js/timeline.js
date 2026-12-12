@@ -171,7 +171,7 @@ function personalinfo(data) {
     contactLink("mailto:" + data.email + mail, "E-mail", "<img src='assets/img/email.png' alt=''/>") +
     ( data.linkedin != undefined ? contactLink("https://" + data.linkedin, "LinkedIn", "<img src='assets/img/linkedin.png' alt=''/>") : "" ) +
     ( github ? contactLink("https://" + github.value, "GitHub", contactIcon(GITHUB_ICON)) : "" ) +
-    contactLink("curriculo/classico/antoniodesouza.pdf", en ? "Download resume (PDF)" : "Baixar currículo (PDF)", contactIcon(DOWNLOAD_ICON) + "<span>" + (en ? "resume" : "currículo") + "</span>") +
+    contactLink("curriculo/compacto/antoniodesouza.pdf", en ? "Download resume (PDF)" : "Baixar currículo (PDF)", contactIcon(DOWNLOAD_ICON) + "<span>" + (en ? "resume" : "currículo") + "</span>") +
     "</div>";
 
     //contactInfo = "<span class='skill badge bg-secondary text-white'>teste</span>";

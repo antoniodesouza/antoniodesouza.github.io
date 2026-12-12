@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=826">
+  <title>Antonio de Souza</title>
+  <style>
+    @font-face { font-family: "Inter"; font-weight: 400; src: url("../../assets/vendor/fonts/Inter-400.ttf") format("truetype"); }
+    @font-face { font-family: "Inter"; font-weight: 500; src: url("../../assets/vendor/fonts/Inter-500.ttf") format("truetype"); }
+    @font-face { font-family: "Inter"; font-weight: 600; src: url("../../assets/vendor/fonts/Inter-600.ttf") format("truetype"); }
+    @font-face { font-family: "Inter"; font-weight: 700; src: url("../../assets/vendor/fonts/Inter-700.ttf") format("truetype"); }
+    @font-face { font-family: "JetBrains Mono"; font-weight: 400; src: url("../../assets/vendor/fonts/JetBrainsMono-400.ttf") format("truetype"); }
+    @font-face { font-family: "JetBrains Mono"; font-weight: 500; src: url("../../assets/vendor/fonts/JetBrainsMono-500.ttf") format("truetype"); }
+
+    :root {
+      --ink-primary: #000000;
+      --ink-secondary: #262626;
+      --ink-muted: #525252;
+      --accent: #000000;
+      --rule: #D4D4D4;
+      --paper: #FFFFFF;
+      --backdrop: #E5E5E5;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink-primary);
+      background: var(--backdrop);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-size: 11px;
+      line-height: 1.38;
+    }
+
+    .sheets-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+      background: var(--backdrop);
+    }
+
+    .a4-page {
+      width: 794px;
+      height: 1123px;
+      background: var(--paper);
+      padding: 26px 36px 20px 36px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 20px rgba(24, 24, 27, 0.08);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .page-body {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Header */
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--ink-primary);
+      gap: 12px;
+    }
+
+    .cv-identity h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--ink-primary);
+    }
+
+    .cv-role {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-top: 3px;
+      letter-spacing: -0.01em;
+    }
+
+    .cv-header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cv-contact {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3px;
+      font-size: 12.3px;
+      color: var(--ink-secondary);
+    }
+
+    .contact-item {
+      text-decoration: none;
+      color: var(--ink-secondary);
+    }
+
+    .cv-qr {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .cv-qr svg {
+      display: block;
+      width: 46px;
+      height: 46px;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-size: 11.8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink-primary);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    /* Intro summary without title */
+    .summary-text {
+      font-size: 13px;
+      line-height: 1.44;
+      color: var(--ink-secondary);
+    }
+
+    /* Vertical Timeline — Natural DOM order for ATS/IA, left-rail visual */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 134px 16px 1fr;
+      align-items: stretch;
+    }
+
+    .tl-content-col {
+      grid-column: 3;
+      grid-row: 1;
+      padding-left: 10px;
+      padding-bottom: 12.5px;
+    }
+
+    .timeline-item:last-child .tl-content-col {
+      padding-bottom: 2px;
+    }
+
+    .tl-rail-col {
+      grid-column: 2;
+      grid-row: 1;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tl-rail-col::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 1px;
+      transform: translateX(-50%);
+      background: #E5E5E5;
+    }
+
+    .timeline-item:first-child .tl-rail-col::before {
+      top: 6px;
+    }
+
+    .timeline-item:last-child .tl-rail-col::before {
+      bottom: auto;
+      height: 8px;
+    }
+
+    .tl-dot {
+      width: 6.5px;
+      height: 6.5px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 1.4px solid #737373;
+      margin-top: 5px;
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+    }
+
+    .tl-dot.current {
+      width: 7.5px;
+      height: 7.5px;
+      background: var(--accent);
+      border: 1.5px solid var(--paper);
+      box-shadow: 0 0 0 1.2px var(--accent);
+      margin-top: 4.5px;
+    }
+
+    .tl-date-col {
+      grid-column: 1;
+      grid-row: 1;
+      padding-top: 2px;
+      padding-right: 6px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .tl-period {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+
+    .tl-role-header {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 3.5px;
+    }
+
+    .tl-company {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.24;
+    }
+
+    .tl-role-sep {
+      color: var(--ink-muted);
+      font-size: 12px;
+    }
+
+    .tl-role-title {
+      font-size: 12.8px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      letter-spacing: -0.01em;
+      line-height: 1.24;
+    }
+
+    .tl-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .tl-bullets li {
+      position: relative;
+      padding-left: 11px;
+      font-size: 12.6px;
+      line-height: 1.41;
+      color: var(--ink-secondary);
+    }
+
+    .tl-bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--ink-primary);
+      font-weight: 700;
+    }
+
+    /* Single-Column Linear Education List (left-aligned dates matching Experience, 100% ATS/AI safe) */
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .edu-item {
+      display: grid;
+      grid-template-columns: 134px 16px 1fr;
+      align-items: baseline;
+    }
+
+    .edu-main {
+      grid-column: 3;
+      grid-row: 1;
+      padding-left: 10px;
+      font-size: 12.8px;
+      line-height: 1.32;
+      color: var(--ink-secondary);
+    }
+
+    .edu-inst {
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .edu-degree {
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .edu-period {
+      grid-column: 1;
+      grid-row: 1;
+      padding-right: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    /* Texto do PDF legível por ATS: sem kerning/ligaduras e sem elementos posicionados
+       nos tópicos (o Chrome os pintaria depois, fora da ordem de leitura) */
+    body { font-kerning: none; font-variant-ligatures: none; text-rendering: geometricPrecision; }
+    .tl-bullets li { position: static; text-indent: -11px; }
+    .tl-bullets li::before { position: static; display: inline-block; width: 11px; text-indent: 0; }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      html, body {
+        background: #FFFFFF !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .sheets-wrapper {
+        background: #FFFFFF !important;
+        padding: 0 !important;
+      }
+
+      .a4-page {
+        box-shadow: none !important;
+        margin: 0 !important;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheets-wrapper">
+    <article class="a4-page" aria-label="Currículo de Antonio de Souza">
+      <div class="page-body" id="cv"></div>
+    </article>
+  </div>
+
+  <template id="qr">
+<svg viewBox="0 0 25 25" shape-rendering="crispEdges" role="img" aria-hidden="true">
+<rect x="0" y="0" width="25" height="25" fill="#FFFFFF"/>
+<path d="M0,0h7v1h-7zM8,0h1v1h-1zM10,0h4v1h-4zM18,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM9,1h2v1h-2zM12,1h1v1h-1zM14,1h1v1h-1zM16,1h1v1h-1zM18,1h1v1h-1zM24,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM10,2h6v1h-6zM18,2h1v1h-1zM20,2h3v1h-3zM24,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM13,3h1v1h-1zM16,3h1v1h-1zM18,3h1v1h-1zM20,3h3v1h-3zM24,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM9,4h1v1h-1zM13,4h2v1h-2zM16,4h1v1h-1zM18,4h1v1h-1zM20,4h3v1h-3zM24,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM10,5h5v1h-5zM16,5h1v1h-1zM18,5h1v1h-1zM24,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h7v1h-7zM8,7h1v1h-1zM10,7h4v1h-4zM16,7h1v1h-1zM0,8h2v1h-2zM3,8h2v1h-2zM6,8h1v1h-1zM9,8h2v1h-2zM12,8h1v1h-1zM14,8h3v1h-3zM18,8h1v1h-1zM24,8h1v1h-1zM2,9h1v1h-1zM4,9h2v1h-2zM7,9h3v1h-3zM11,9h1v1h-1zM15,9h1v1h-1zM19,9h5v1h-5zM0,10h1v1h-1zM2,10h5v1h-5zM8,10h1v1h-1zM10,10h3v1h-3zM15,10h2v1h-2zM19,10h3v1h-3zM24,10h1v1h-1zM0,11h3v1h-3zM9,11h2v1h-2zM14,11h2v1h-2zM17,11h1v1h-1zM21,11h4v1h-4zM0,12h2v1h-2zM3,12h2v1h-2zM6,12h2v1h-2zM9,12h1v1h-1zM12,12h1v1h-1zM16,12h1v1h-1zM18,12h2v1h-2zM24,12h1v1h-1zM0,13h2v1h-2zM4,13h1v1h-1zM8,13h2v1h-2zM11,13h2v1h-2zM15,13h3v1h-3zM20,13h1v1h-1zM23,13h1v1h-1zM0,14h2v1h-2zM3,14h4v1h-4zM8,14h1v1h-1zM15,14h1v1h-1zM17,14h2v1h-2zM20,14h5v1h-5zM0,15h1v1h-1zM2,15h2v1h-2zM7,15h4v1h-4zM14,15h1v1h-1zM16,15h1v1h-1zM18,15h2v1h-2zM21,15h2v1h-2zM24,15h1v1h-1zM0,16h1v1h-1zM3,16h2v1h-2zM6,16h2v1h-2zM9,16h1v1h-1zM12,16h2v1h-2zM16,16h5v1h-5zM22,16h2v1h-2zM8,17h1v1h-1zM10,17h1v1h-1zM16,17h1v1h-1zM20,17h1v1h-1zM22,17h2v1h-2zM0,18h7v1h-7zM10,18h2v1h-2zM13,18h2v1h-2zM16,18h1v1h-1zM18,18h1v1h-1zM20,18h1v1h-1zM24,18h1v1h-1zM0,19h1v1h-1zM6,19h1v1h-1zM11,19h1v1h-1zM13,19h1v1h-1zM15,19h2v1h-2zM20,19h1v1h-1zM23,19h2v1h-2zM0,20h1v1h-1zM2,20h3v1h-3zM6,20h1v1h-1zM8,20h2v1h-2zM11,20h2v1h-2zM15,20h6v1h-6zM23,20h1v1h-1zM0,21h1v1h-1zM2,21h3v1h-3zM6,21h1v1h-1zM8,21h1v1h-1zM11,21h1v1h-1zM13,21h2v1h-2zM17,21h2v1h-2zM23,21h2v1h-2zM0,22h1v1h-1zM2,22h3v1h-3zM6,22h1v1h-1zM9,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM16,22h2v1h-2zM20,22h5v1h-5zM0,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM10,23h1v1h-1zM12,23h1v1h-1zM19,23h2v1h-2zM22,23h3v1h-3zM0,24h7v1h-7zM8,24h1v1h-1zM11,24h2v1h-2zM16,24h1v1h-1zM21,24h1v1h-1zM24,24h1v1h-1z" fill="#000000"/>
+</svg>
+  </template>
+
+  <script>
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+      });
+    }
+
+    var SEP = '<span class="tl-role-sep" aria-hidden="true">·</span>';
+
+    function header(d) {
+      var url = "https://" + d.website.replace(/^www\./, "");
+      return '<header class="cv-header"><div class="cv-identity">'
+        + "<h1>" + esc(d.name) + "</h1>"
+        + '<p class="cv-role">' + esc(d.title) + "</p></div>"
+        + '<div class="cv-header-right"><div class="cv-contact">'
+        + '<a class="contact-item" href="mailto:' + esc(d.email) + '">' + esc(d.email) + "</a>"
+        + '<a class="contact-item" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(d.website) + "</a></div>"
+        + '<a class="cv-qr" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="QR Code para ' + esc(url) + '">'
+        + document.getElementById("qr").innerHTML + "</a></div></header>";
+    }
+
+    function experience(e) {
+      var bullets = [].concat(e.compact || e.description || []);
+      return '<div class="timeline-item"><div class="tl-content-col"><div class="tl-role-header">'
+        + '<span class="tl-company">' + esc(e.employer) + "</span> " + SEP + " "
+        + '<span class="tl-role-title">' + esc(e.title) + "</span></div>"
+        + '<ul class="tl-bullets">' + bullets.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></div>"
+        + '<div class="tl-rail-col" aria-hidden="true"><span class="tl-dot' + (e.end === "Atual" ? " current" : "") + '"></span></div>'
+        + '<div class="tl-date-col"><span class="tl-period">' + esc(e.start) + " – " + esc(e.end) + "</span></div></div>";
+    }
+
+    function degree(g) {
+      return '<div class="edu-item"><div class="edu-main">'
+        + '<span class="edu-inst">' + esc(g.institution) + "</span> " + SEP + " "
+        + '<span class="edu-degree">' + esc(g.compactTitle || g.title) + "</span></div>"
+        + '<span class="edu-period">' + esc(g.start) + " – " + esc(g.end) + "</span></div>";
+    }
+
+    function section(id, title, cls, body) {
+      return '<section aria-labelledby="' + id + '"><h2 id="' + id + '" class="section-title">' + title + "</h2>"
+        + '<div class="' + cls + '">' + body + "</div></section>";
+    }
+
+    fetch("../../data/antoniodesouza.json?" + Date.now())
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        document.getElementById("cv").innerHTML = header(d)
+          + '<p class="summary-text">' + esc(d.compactDescription || d.description) + "</p>"
+          + section("exp-heading", "Experiência Profissional", "timeline", d.experience.map(experience).join(""))
+          + section("edu-heading", "Formação Acadêmica", "edu-list",
+              d.degree.filter(function (g) { return !g.compactHide; }).map(degree).join(""));
+      });
+  </script>
+</body>
+</html>
