@@ -2,7 +2,7 @@
   "name": "Antonio de Souza",
   "avatar": "https://avatars.githubusercontent.com/u/1105363?v=4",
   "title": "Staff Software Engineer",
-  "description": "Staff Software Engineer com mais de 18 anos de experiência em engenharia de software, com atuação em arquitetura de sistemas e liderança técnica de produtos digitais e financeiros. Liderei iniciativas de arquitetura multi-cloud para produtos de alto volume transacional. Atualmente lidero a evolução de aplicativos, APIs e plataformas de dados e aplico IA generativa à automação da publicação de produtos.",
+  "description": "Staff Software Engineer com mais de 18 anos de experiência em engenharia de software. Atuei com front-end, back-end, desenvolvimento full stack, arquitetura em nuvem e IA generativa, além de liderar times de tecnologia em produtos digitais e financeiros.",
   "email": "contato@antoniodesouza.com.br",
   "website": "www.antoniodesouza.com.br",
   "linkedin": "br.linkedin.com/in/antoniodesouza",
@@ -31,8 +31,8 @@
       "employer": "Desrotulando",
       "title": "Staff Software Engineer",
       "description": [
-        "Automação da publicação de produtos com IA generativa: 97% publicados diretamente e 3% encaminhados para revisão humana.",
-        "Liderança técnica de apps, APIs, painel administrativo e dados, com arquitetura serverless em AWS, GCP e Firebase.",
+        "Automação da publicação de produtos com extração de dados de rótulos por IA generativa. 97% dos produtos publicados automaticamente e 3% encaminhados para revisão humana.",
+        "Liderança técnica do app em Flutter e Dart, do painel administrativo e da plataforma de dados. Backends em Go e em TypeScript com Node.js, com arquitetura serverless em AWS, GCP e Firebase.",
         "Governança de IA com prompts versionados, auditoria e revisão humana, além de agentes com acesso ao BigQuery via MCP."
       ],
       "skills": "Gemini API, IA Generativa, OpenCV, AWS, Cloud Architecture, GCP, Firebase, BigQuery, Flutter, Dart, Kotlin, Swift, Python, Node.js, Serverless, MongoDB, Firestore, Redis, RabbitMQ, GitHub Actions, Codemagic, Bitrise, Jenkins, Java, MySQL, Android, iOS, Claude API, Go, JavaScript, TypeScript, PostgreSQL, DynamoDB, RDS, MCP, LangChain, LangGraph, RAG, pgvector, OpenAI API, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
@@ -50,9 +50,9 @@
       "employer": "Itaú Unibanco",
       "title": "Tech Lead | Software Architect",
       "description": [
-        "Liderança técnica de produtos de alto volume transacional e do design system corporativo, com mentoria de squads.",
+        "Liderança técnica de produtos de alto volume transacional e do design system corporativo. Mentoria de squads.",
         "Arquitetura multi-cloud em AWS, GCP e Azure sob requisitos de LGPD e PCI DSS.",
-        "Evolução de apps nativos e APIs, com CI/CD e observabilidade."
+        "Evolução de apps bancários nativos em Swift (iOS) e Kotlin (Android) e de APIs com TypeScript em Node.js. CI/CD e observabilidade."
       ],
       "skills": "AWS, Cloud Architecture, GCP, Azure, C#, .NET, .NET Core, Java, Python, Node.js, Spring Boot, Angular, React, React Native, PWS, TypeScript, Kotlin, Swift, MVVM, Clean Architecture, GitHub Actions, Jenkins, AWS CodePipeline, Splunk, Grafana, Prometheus, AppDynamics, MySQL, Android, iOS, Azure Pipelines, Bitbucket Pipelines",
       "apps": [
@@ -74,11 +74,11 @@
       "employer": "Modalmais",
       "title": "Tech Lead | Mobile Software Engineer",
       "description": [
-        "Liderança técnica de squads de investimentos e banking digital.",
-        "Evolução de apps nativos iOS e Android e de BFFs em C#/.NET, .NET Core, Node.js e Python, com arquitetura em nuvem na AWS, CI/CD e acompanhamento de métricas de entrega.",
-        "Estruturação de programas de mentoria e formação de novos talentos."
+        "Liderança técnica de squads e estruturação de programas de mentoria e formação de novos talentos.",
+        "Evolução dos apps de investimentos e banking digital em Swift (iOS) e Kotlin (Android). BFFs em C# com .NET e .NET Core, TypeScript com Node.js e Python.",
+        "Arquitetura na AWS, CI/CD e acompanhamento de métricas de entrega."
       ],
-      "skills": "AWS, Cloud Architecture, iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
+      "skills": "AWS, Cloud Architecture, iOS, Swift, Android, Kotlin, C#, .NET, Web API, Node.js, TypeScript, Scrum, Kanban, Java, Python, MySQL, .NET Core, Jenkins, Azure Pipelines, AWS CodePipeline, Bitbucket Pipelines",
       "apps": [
         {
           "name": "modalmais",
@@ -93,11 +93,11 @@
       "employer": "Superdigital",
       "title": "Tech Lead | Mobile Software Engineer",
       "description": [
-        "Liderança técnica de squad mobile em produto de conta digital, da arquitetura à entrega, em ambiente de alta velocidade e missão crítica.",
-        "Apps nativos iOS (Objective-C e Swift) e Android (Java e Kotlin), com atuação no BFF em C#/.NET, Node.js e Python.",
+        "Liderança técnica do squad mobile da conta digital, da arquitetura à entrega em ambiente de missão crítica.",
+        "Desenvolvimento dos apps da conta digital para iOS (Objective-C e Swift) e Android (Java e Kotlin) e atuação no BFF que atendia os apps, em C#/.NET, Node.js com TypeScript e Python.",
         "Integração com bancos relacionais (SQL Server, MySQL, PostgreSQL) e NoSQL (MongoDB)."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Node.js, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Python, Node.js, TypeScript, Kotlin, C#, .NET, SQL Server, MySQL, MongoDB, PostgreSQL"
     },
     {
       "start": "Ago/2014",
@@ -105,10 +105,10 @@
       "employer": "VMX 360º",
       "title": "Fullstack Developer",
       "description": [
-        "Apps nativos iOS (Objective-C e Swift) e Android (Java) em múltiplos projetos para clientes de diferentes segmentos, incluindo protótipos e módulos de captação de leads e chamadas.",
-        "Atuação no BFF em C#/.NET, Node.js e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
+        "Entrega de protótipos e módulos de captação de leads e chamadas em projetos de apps nativos para clientes de diferentes segmentos. iOS com Objective-C e Swift e Android com Java.",
+        "Atuação no BFF em C#/.NET, Node.js com TypeScript e Python, com persistência em SQL Server, MySQL, Oracle e MongoDB."
       ],
-      "skills": "iOS, Objective-C, Swift, Android, Java, Python, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, SQL Server, MySQL, MongoDB, SQL, Oracle"
+      "skills": "iOS, Objective-C, Swift, Android, Java, Python, C#, .NET, React, React Native, Electron, PhoneGap, Cordova, PWA, Node.js, TypeScript, SQL Server, MySQL, MongoDB, SQL, Oracle"
     },
     {
       "start": "Mar/2014",
@@ -116,10 +116,10 @@
       "employer": "Agência Vision",
       "title": "Desenvolvedor Mobile",
       "description": [
-        "Apps iOS (Objective-C) e Android (Java) para campanhas e produtos de grandes marcas, como prestador de serviços.",
-        "Desenvolvimento de backend e APIs em C#/.NET (Web API e Entity Framework), Node.js e Python, com bancos SQL Server, MySQL e Oracle."
+        "Desenvolvimento de apps para campanhas e produtos de grandes marcas como prestador de serviços, com Objective-C no iOS e Java no Android.",
+        "Desenvolvimento de backend e APIs em C#/.NET (Web API e Entity Framework), Node.js com TypeScript e Python, com bancos SQL Server, MySQL e Oracle."
       ],
-      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, PhoneGap, Cordova, WebAPI, SQL, MySQL, Oracle, Entity Framework"
+      "skills": "iOS, Objective-C, Android, Java, Python, C#, .NET, React, Node.js, TypeScript, PhoneGap, Cordova, WebAPI, SQL, MySQL, Oracle, Entity Framework"
     },
     {
       "start": "Jul/2012",
@@ -127,10 +127,10 @@
       "employer": "Wappa Brasil",
       "title": "Desenvolvedor Mobile",
       "description": [
-        "Desenvolvimento de produtos próprios: painel web administrativo, app iOS e site institucional, além de apps Android e BlackBerry.",
-        "Desenvolvimento de backend e web services em C#/.NET, Node.js, Python e Java com Hibernate, com bancos SQL Server, Oracle e MySQL."
+        "Desenvolvimento dos apps próprios para iOS (Objective-C), Android (Java) e BlackBerry, além do painel web administrativo e do site institucional.",
+        "Backend e web services em C#/.NET, Node.js, Python e Java com Hibernate, com bancos SQL Server, Oracle e MySQL. TypeScript com Node.js após a estreia pública da linguagem em outubro de 2012."
       ],
-      "skills": "iOS, Objective-C, Android, Java, Python, Node.js, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
+      "skills": "iOS, Objective-C, Android, Java, Python, Node.js, TypeScript, BlackBerry, C#, .NET, Hibernate, SQL Server, Oracle, SQL, MySQL",
       "apps": [
         {
           "name": "Wappa Táxi",
